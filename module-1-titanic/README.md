@@ -20,7 +20,7 @@ import joblib
 import requests
 from io import BytesIO
 
-BASE_URL = "https://raw.githubusercontent.com/username/ml-course-ivanov/main/module-1-titanic"
+BASE_URL = "https://github.com/fuzake/ml-course-denisov/raw/refs/heads/main/module-1-titanic/"
 
 model = joblib.load(BytesIO(requests.get(f"{BASE_URL}/models/lr_model.pkl").content))
 scaler = joblib.load(BytesIO(requests.get(f"{BASE_URL}/models/scaler.pkl").content))
